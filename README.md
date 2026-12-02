@@ -191,7 +191,7 @@ The objective of Simon Says is to memorize all the previous lights in order of h
     - Shows the sequence.
     - Checks the players answer.
     - If correct, it will play the success sound and increase the level.
-    - IF Incorrect, it will play failure sounds, and sets gameOver = true.
+    - If incorrect, it will play failure sounds, and sets gameOver = true.
     
                   
 
