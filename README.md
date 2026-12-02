@@ -183,6 +183,8 @@ loop()
   Example:  void loop()
   
   Purpose:  Controls the entire game
+
+  Process:
   
     - Starts the game at Level 1.
     - Generates a new random step.
