@@ -36,7 +36,7 @@ The objective of Simon Says is to memorize all the previous lights in order of h
 
 
 
-playNote()
+### playNote()
 
   Example:  void playNote(int frequency, in duration)
   
@@ -50,7 +50,7 @@ playNote()
 
 
 
-startSound()
+### startSound()
 
   Example: void startSound()
   
@@ -61,7 +61,7 @@ startSound()
 
 
 
-successSound()
+### successSound()
 
   Example: void successSound()
   
@@ -72,7 +72,7 @@ successSound()
 
 
 
-errorSound()
+### errorSound()
 
   Example: void errorSound()
   
@@ -83,7 +83,7 @@ errorSound()
 
 
 
-endSound()
+### endSound()
 
   Example:  void endSound()
   
@@ -94,7 +94,7 @@ endSound()
 
 
 
-readButtons()
+### readButtons()
 
   Example:  int readbuttons()
   
@@ -108,7 +108,7 @@ readButtons()
 
 
 
-waitForButton()
+### waitForButton()
 
   Example: int waitForButton()
   
@@ -118,7 +118,7 @@ waitForButton()
   - Debounces the button presses
   - Makes sure a button is released before accepting a new press
     
-Returns:
+  Returns:
   - LEFT
   - RIGHT
   - BOTH_BUTTONS
@@ -126,7 +126,7 @@ Returns:
 
 
 
-showSequence()
+### showSequence()
 
   Example:  void showSequence(int sequence[], int length)
   
@@ -147,7 +147,7 @@ showSequence()
 
 
 
-checkAnswer()
+### checkAnswer()
 
   Example:  bool checkAnswer(int sequence[], int length)
 
@@ -164,7 +164,7 @@ checkAnswer()
 
 
 
-setup()
+### setup()
 
   Example:  void setup()
   
@@ -178,7 +178,7 @@ setup()
 
 
 
-loop()
+### loop()
 
   Example:  void loop()
   
